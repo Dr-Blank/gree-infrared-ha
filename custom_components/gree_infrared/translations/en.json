@@ -1,0 +1,123 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Device is already configured",
+      "no_infrared_emitters": "No infrared emitter entities found. Please set up an infrared device first."
+    },
+    "error": {
+      "no_hvac_modes": "Select at least one supported mode."
+    },
+    "step": {
+      "reconfigure": {
+        "data": {
+          "hvac_modes": "Supported modes",
+          "infrared_emitter_entity_id": "Infrared emitter",
+          "infrared_receiver_entity_id": "Infrared receiver"
+        },
+        "data_description": {
+          "hvac_modes": "Select the operating modes your AC unit supports. Heat is not available on all models.",
+          "infrared_emitter_entity_id": "The infrared emitter entity to use for sending commands.",
+          "infrared_receiver_entity_id": "Optional — allows the integration to update state when the physical remote is used."
+        },
+        "description": "Change the infrared entities and the supported modes of your Gree AC.",
+        "title": "Reconfigure Gree AC"
+      },
+      "user": {
+        "data": {
+          "hvac_modes": "Supported modes",
+          "infrared_emitter_entity_id": "Infrared emitter",
+          "infrared_receiver_entity_id": "Infrared receiver"
+        },
+        "data_description": {
+          "hvac_modes": "Select the operating modes your AC unit supports. Heat is not available on all models.",
+          "infrared_emitter_entity_id": "The infrared emitter entity to use for sending commands.",
+          "infrared_receiver_entity_id": "Optional — allows the integration to update state when the physical remote is used."
+        },
+        "description": "Select an infrared emitter and the modes your Gree AC supports.",
+        "title": "Set up Gree AC"
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "send_test": {
+        "name": "Send test command"
+      }
+    },
+    "select": {
+      "fix": {
+        "name": "Wi-Fi fix",
+        "state": {
+          "custom": "Custom recipe",
+          "fix_1": "Fix 1",
+          "fix_2": "Fix 2",
+          "fix_3": "Fix 3",
+          "original": "No fix (Wi-Fi drops)"
+        }
+      }
+    },
+    "sensor": {
+      "last_sent": {
+        "name": "Last sent code"
+      }
+    },
+    "switch": {
+      "light": {
+        "name": "Panel light"
+      },
+      "turbo": {
+        "name": "Turbo"
+      },
+      "xfan": {
+        "name": "Xtra fan"
+      }
+    },
+    "text": {
+      "recipe": {
+        "name": "Custom recipe"
+      }
+    }
+  },
+  "exceptions": {
+    "code_or_raw": {
+      "message": "Give either a code or raw timings, not both."
+    },
+    "entry_required": {
+      "message": "Choose which Gree AC to use."
+    },
+    "invalid_recipe": {
+      "message": "Nothing was changed or sent: {error}. Copy the text again, exactly as given."
+    }
+  },
+  "selector": {
+    "hvac_modes": {
+      "options": {
+        "auto": "Auto",
+        "cool": "Cool",
+        "dry": "Dry",
+        "fan_only": "Fan only",
+        "heat": "Heat"
+      }
+    }
+  },
+  "services": {
+    "send_code": {
+      "description": "Sends any code to the AC, exactly as given.",
+      "fields": {
+        "code": {
+          "description": "8 hexadecimal bytes. Put each further code on a new line.",
+          "name": "Code"
+        },
+        "config_entry_id": {
+          "description": "Only needed when more than one Gree AC is set up.",
+          "name": "Gree AC"
+        },
+        "raw": {
+          "description": "Pulse and space lengths in microseconds, separated by commas or spaces.",
+          "name": "Raw timings"
+        }
+      },
+      "name": "Send code"
+    }
+  }
+}

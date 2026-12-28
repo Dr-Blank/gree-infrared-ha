@@ -1,0 +1,15 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v1.6.0
+_src_path: https://github.com/Dr-Blank/ha-integration-ci
+default_branch: main
+description: Test build of the Home Assistant Gree Infrared integration for trying
+    out frame variants
+display_name: Gree Infrared (test build)
+domain: gree_infrared
+editable_library: ''
+hacs_ignore: brands
+homeassistant_min: 2026.12.0
+mypy_untyped_modules:
+- infrared_protocols.*
+project_type: integration
+repo_name: gree-infrared-ha

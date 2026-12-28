@@ -1,0 +1,16 @@
+send_code:
+  fields:
+    code:
+      example: "19 08 20 50 00 60 00 10"
+      selector:
+        text:
+          multiline: true
+    raw:
+      example: "9000, -4500, 620, -1600"
+      selector:
+        text:
+          multiline: true
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: gree_infrared
